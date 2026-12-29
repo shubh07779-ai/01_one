@@ -6,4 +6,11 @@ btn_save.addEventListener('click', function(){
 
 btn_save.addEventListener('dblclick', function(){
     console.log("Double Click");
+});
+
+
+let fr = document.getElementById('form');
+
+fr.addEventListener('submit', function(){
+    console.log("Form Submitted.")
 })
